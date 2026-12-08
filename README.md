@@ -13,7 +13,7 @@ PS C:\> Get-ADUser hawkode -Properties Description, info, MemberOf, AdminCount
 DistinguishedName : CN=hawkode,OU=SuperUser 😎,DC=homelab,DC=internal
 Enabled           : True
 Description       : One does not simply walk into Domain Admin. Usually. 🙃
-info              : Entra ID, AD, Kerberos, privesc, phishing, and the logs that catch them.
+info              : Never done it before? Build it, break it, learn it, own it.
 MemberOf          : {Protected Users}
 AdminCount        : 0
 ```
