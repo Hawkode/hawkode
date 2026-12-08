@@ -15,7 +15,7 @@ Enabled           : True
 Description       : One does not simply walk into Domain Admin. Usually. 🙃
 info              : Never done it before? Give me a week. Iʼll learn it, bre⁠ak it, make it work.
 MemberOf          : {Protected Users}
-AdminCount        :
+AdminCount        : ͏0
 ```
 
 #### ~/focus
