@@ -18,7 +18,7 @@ MemberOf          : {Protected Users}
 AdminCount        : 0
 ```
 
-#### ~/main_quest
+#### ~/focus
 ```diff
 + [*] Automating joiners, movers, leavers and access reviews across AD and Entra ID
 + [*] Hunting standing admins, risky app consents and stale accounts
@@ -27,18 +27,18 @@ AdminCount        : 0
 + [*] Taking Windows from low-priv to SYSTEM, then catching it in Splunk
 ```
 
-#### ~/crafted
+#### ~/tools
 - `[+]` [entra-iam-automation](https://github.com/Hawkode/entra-iam-automation) - joiner, mover, leaver and access reviews for Entra ID and hybrid AD.
 - `[+]` [MailGuard](https://github.com/Hawkode/MailGuard) - phishing triage CLI: headers, links, attachments and SPF/DKIM/DMARC, scored.
 - `[+]` [Windows-Health-Monitor](https://github.com/Hawkode/Windows-Health-Monitor) - endpoint posture checks (Defender, firewall, patching, BitLocker, log clearing) written to the Windows event log, with Splunk searches. Tested on PowerShell 5.1 and 7.
 - `[+]` [PasswordAnalyzer](https://github.com/Hawkode/PasswordAnalyzer) - password auditor: entropy, Have I Been Pwned k-anonymity check, zxcvbn strength.
 
-#### ~/prod
+#### ~/production
 - `[+]` [Two-site domain consolidation](https://hawkode.github.io/projects/windows-server-2022-domain-migration/) - two office domains merged into one on Windows Server 2022, 60+ users moved, Entra ID identities matched.
 - `[+]` [Snipe-IT asset inventory](https://hawkode.github.io/projects/snipe-it-asset-inventory/) - every device tracked to a site, a desk and a lifecycle stage.
 - `[+]` [Network cabling & port mapping](https://hawkode.github.io/projects/network-cabling-port-mapping/) - patch panel to wall socket: traced, labelled, documented.
 
-#### ~/training_grounds
+#### ~/labs
 - `[+]` [Hybrid hardening lab](https://hawkode.github.io/projects/hybrid-hardening-lab/) - Server 2025 DC hardened to the Microsoft baseline, synced to Entra ID, and JML automation tested through Entra Connect.
 - `[+]` [IAM Lab in Entra ID](https://hawkode.github.io/projects/entra-iam-lab/) - RBAC, Conditional Access, PIM and access reviews from an empty tenant.
 - `[+]` [Windows Privilege Escalation](https://hawkode.github.io/projects/windows-privilege-escalation/) - low-priv to SYSTEM, and the event IDs that expose it.
@@ -49,9 +49,9 @@ AdminCount        : 0
 - `[+]` [John the Ripper](https://hawkode.github.io/guides/john-the-ripper-password-cracking/) - offline cracking, and why the hash is the real defence.
 - `[+]` [Home network](https://hawkode.github.io/projects/home-network-udr7/) - VLANs and zone firewall rules. Untrusted traffic shall not pass.
 
-#### ~/inventory
+#### ~/stack
 ```text
-┌──(hawkode㉿kali)-[~/inventory]
+┌──(hawkode㉿kali)-[~/stack]
 └─$ ls
 active-directory  entra-connect    john             powershell    snort           wireshark
 burpsuite         exchange-online  metasploit       privesccheck  splunk
