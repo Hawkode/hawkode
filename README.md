@@ -22,12 +22,13 @@ AdminCount        : 0
 ```diff
 + [*] Automating joiners, movers, leavers and access reviews across AD and Entra ID
 + [*] Hunting standing admins, risky app consents and stale accounts
-+ [*] Splitting networks into VLANs that actually mean something
++ [*] Assessing AD and Entra ID with PingCastle, BloodHound, Maester and ScubaGear
 + [*] Closing patch gaps before a scanner finds them
 + [*] Testing Windows privilege escalation and detecting it in Splunk
 ```
 
 #### ~/tools
+- `[+]` [identity-assessment](https://github.com/Hawkode/identity-assessment) - AD and Entra ID security assessment with PingCastle, BloodHound CE, Maester and ScubaGear: seed known misconfigs, scan, fix, rescan. *(in progress)*
 - `[+]` [entra-iam-automation](https://github.com/Hawkode/entra-iam-automation) - joiner, mover, leaver and access reviews for Entra ID and hybrid AD.
 - `[+]` [MailGuard](https://github.com/Hawkode/MailGuard) - phishing triage CLI: headers, links, attachments and SPF/DKIM/DMARC, scored.
 - `[+]` [Windows-Health-Monitor](https://github.com/Hawkode/Windows-Health-Monitor) - endpoint posture checks (Defender, firewall, patching, BitLocker, log clearing) written to the Windows event log, with Splunk searches. Tested on PowerShell 5.1 and 7.
