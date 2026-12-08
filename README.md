@@ -24,7 +24,7 @@ AdminCount        : 0
 + [*] Hunting standing admins, risky app consents and stale accounts
 + [*] Splitting networks into VLANs that actually mean something
 + [*] Closing patch gaps before a scanner finds them
-+ [*] Taking Windows from low-priv to SYSTEM, then catching it in Splunk
++ [*] Testing Windows privilege escalation and detecting it in Splunk
 ```
 
 #### ~/tools
@@ -44,10 +44,10 @@ AdminCount        : 0
 - `[+]` [Windows Privilege Escalation](https://hawkode.github.io/projects/windows-privilege-escalation/) - low-priv to SYSTEM, and the event IDs that expose it.
 - `[+]` [Splunk privesc detection](https://hawkode.github.io/projects/splunk-privesc-detection/) - Sysmon data and SPL detections for privesc techniques, mapped to MITRE ATT&CK.
 - `[+]` [Windows Health Monitor](https://hawkode.github.io/projects/windows-health-monitor/) - part 3: harden the host, and alert when the monitor goes quiet.
-- `[+]` [Metasploitable 2 pentest](https://github.com/Hawkode/Penetration-testing-techniques-Metasploitable-2-) - breaking a box built to be broken.
+- `[+]` [Metasploitable 2 pentest](https://github.com/Hawkode/Penetration-testing-techniques-Metasploitable-2-) - exploitation practice on a deliberately vulnerable host.
 - `[+]` [Hydra](https://hawkode.github.io/guides/hydra-online-password-attacks/) - online password attacks, and how to spot and stop them.
 - `[+]` [John the Ripper](https://hawkode.github.io/guides/john-the-ripper-password-cracking/) - offline cracking, and why the hash is the real defence.
-- `[+]` [Home network](https://hawkode.github.io/projects/home-network-udr7/) - VLANs and zone firewall rules. Untrusted traffic shall not pass.
+- `[+]` [Home network](https://hawkode.github.io/projects/home-network-udr7/) - VLANs and zone firewall rules.
 
 #### ~/stack
 ```text
@@ -60,6 +60,4 @@ dns               hashcat          nmap             robocopy      windows-server
 endpoint-central  hydra            openvas          snipe-it      wireguard
 ```
 
-```diff
-- [-] Meterpreter session 1 closed.  Reason: User exit 👋
-```
+More write-ups and guides at [hawkode.github.io](https://hawkode.github.io).
