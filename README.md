@@ -25,6 +25,7 @@ AdminCount        : ͏0
 + [*] Assessing AD and Entra ID with PingCastle, BloodHound, Maester and ScubaGear
 + [*] Closing patch gaps before a scanner finds them
 + [*] Testing Windows privilege escalation and detecting it in Splunk
++ [*] Not trusting green ticks: every fix checked with a second tool before it's done
 ```
 
 #### ~/tools
