@@ -8,13 +8,14 @@
 ```
 
 ```powershell
-PS C:\> Get-ADUser hawkode -Properties Description, info, MemberOf
+PS C:\> Get-ADUser hawkode -Properties Description, info, MemberOf, AdminCount
 
 DistinguishedName : CN=hawkode,OU=SuperUser 😎,DC=homelab,DC=internal
 Enabled           : True
 Description       : One does not simply walk into Domain Admin. Usually. 🙃
 info              : Never done it before? Give me a week. Iʼll learn it, bre⁠ak it, make it work.
 MemberOf          : {Protected Users}
+AdminCount        :
 ```
 
 #### ~/focus
