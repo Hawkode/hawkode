@@ -18,11 +18,6 @@ MemberOf          : {Protected Users}
 AdminCount        : 0
 ```
 
-#### ~/certs
-```text
-CCNA · Security+ · Network+ · A+ · AZ-900 · SC-900 · SC-300 (studying)
-```
-
 #### ~/focus
 ```diff
 + [*] Automating joiners, movers, leavers and access reviews across AD and Entra ID
