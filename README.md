@@ -10,17 +10,12 @@
 ```powershell
 PS C:\> Get-ADUser hawkode -Properties Description, info, MemberOf, AdminCount
 
-DistinguishedName : CN=hawkode,OU=Engineering,DC=homelab,DC=internal
+DistinguishedName : CN=hawkode,OU=SuperUser 😎,DC=homelab,DC=internal
 Enabled           : True
-Description       : IT Systems Engineer · Infrastructure, Security & IAM
-info              : Hybrid identity, endpoint hardening, and the detections that back them.
+Description       : One does not simply walk into Domain Admin. Usually. 🙃
+info              : Entra ID, AD, Kerberos, privesc, phishing, and the logs that catch them.
 MemberOf          : {Protected Users}
 AdminCount        : 0
-```
-
-#### ~/certs
-```text
-CCNA · Security+ · Network+ · A+ · AZ-900 · SC-900 · SC-300 (studying)
 ```
 
 #### ~/focus
